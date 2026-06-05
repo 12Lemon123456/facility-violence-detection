@@ -94,15 +94,15 @@ CPU latency: ~551 ms per 32-frame window (`outputs/exp05_latency/latency_summary
 
 ## 8. Screenshots
 
-| View | File |
-|------|------|
-| Project structure | `screenshots/00-project-structure.png` |
-| Login | `screenshots/01-login.png` |
-| Dashboard | `screenshots/02-dashboard.png` |
-| Video analysis | `screenshots/03-video-analysis.png` |
-| Alerts | `screenshots/04-alerts.png` |
-| Model status | `screenshots/05-model-status.png` |
-| Settings | `screenshots/06-settings.png` |
+| View | Screenshot |
+|------|-------------|
+| Project structure | ![Project structure](screenshots/00-project-structure.png) |
+| Login | ![Login](screenshots/01-login.png) |
+| Dashboard | ![Dashboard](screenshots/02-dashboard.png) |
+| Video analysis | ![Video analysis](screenshots/03-video-analysis.png) |
+| Alerts | ![Alerts](screenshots/04-alerts.png) |
+| Model status | ![Model status](screenshots/05-model-status.png) |
+| Settings | ![Settings](screenshots/06-settings.png) |
 
 ## 9. How to Run
 
