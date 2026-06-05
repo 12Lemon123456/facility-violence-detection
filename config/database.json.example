@@ -1,0 +1,11 @@
+{
+  "engine": "sqlite",
+  "note": "Runtime uses SQLite at database/smart_prison_web.db. For optional MySQL, copy to database.json and set MYSQL_* in .env.",
+  "mysql": {
+    "host": "127.0.0.1",
+    "port": 3306,
+    "user": "your_mysql_user",
+    "password": "your_mysql_password",
+    "database": "smart_prison"
+  }
+}

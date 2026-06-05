@@ -1,0 +1,6 @@
+{
+  "backend_port": 5000,
+  "frontend_port": 5173,
+  "backend": 5000,
+  "frontend": 5173
+}
